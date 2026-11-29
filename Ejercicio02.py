@@ -4,8 +4,10 @@ scores = {'ada': 88, 'leo': 75, 'mira': 90}
 player = 'mira'
 
 # Completa el codigo para devolver el resultado:
-'''player = 90
-print(sorted(scores.items()))'''
+'''
+player = 90
+print(sorted(scores.items()))
+'''
 
 # Resultado esperado: [('ada', 88), ('leo', 75), ('mira', 90)]
 

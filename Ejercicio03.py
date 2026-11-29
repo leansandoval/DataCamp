@@ -18,7 +18,8 @@ def timed(func):
 def summarize(values):
     return sum(values)
 
-print(summarize([3, 4, 5]))'''
+print(summarize([3, 4, 5]))
+'''
 
 # Resultado esperado:
 # Elapsed: 0.0
@@ -34,7 +35,6 @@ def timed(func):
     return wrapper
 
 @timed
-
 def summarize(values):
     return sum(values)
 
